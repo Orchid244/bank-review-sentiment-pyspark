@@ -1,0 +1,4 @@
+model,feature_method,f1,accuracy,weighted_precision,weighted_recall,auc,notes
+LogisticRegression,TF-IDF unigram,0.9141,0.9176,0.9125,0.9176,0.8736,Multi-model comparison experiment
+LinearSVC,TF-IDF unigram,0.9108,0.9176,0.9108,0.9176,0.8805,Multi-model comparison experiment
+NaiveBayes,TF-IDF unigram,0.9202,0.9206,0.9198,0.9206,0.7591,Baseline model; selected for further tuning based on F1 score
